@@ -3,6 +3,7 @@ import { Lexend, Manrope, Caveat } from 'next/font/google'
 import { Analytics } from '@vercel/analytics/next'
 import { notFound } from 'next/navigation'
 import { hasLocale } from './dictionaries'
+import { SITE_NAME, SITE_URL } from '@/lib/site'
 import '../globals.css'
 
 const lexend = Lexend({
@@ -27,8 +28,12 @@ const caveat = Caveat({
 })
 
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
   title: 'Portfolio · Celes',
   description: 'Product Designer & Nomad — UX/UI, Product Strategy.',
+  openGraph: {
+    siteName: SITE_NAME,
+  },
 }
 
 export async function generateStaticParams() {

@@ -1,4 +1,9 @@
 {
+  "meta": {
+    "og_title": "Portfolio Celeste",
+    "og_description": "Product Designer"
+  },
+
   "hero": {
     "subtitle": "Bajá despacio. Si te moves el camino aparece. ↓",
 
@@ -245,6 +250,8 @@
     },
 
     "doku": {
+      "og_title": "Caso de estudio – Doku",
+      "og_description": "Caso de estudio · App de viajes",
       "meta_title": "Doku · Caso de estudio · Celes",
       "meta_description": "Caso de estudio: Doku — Todo tu viaje, en un solo lugar.",
       "hero": {
@@ -336,6 +343,8 @@
       }
     },
     "journey": {
+      "og_title": "Caso de estudio – Journey",
+      "og_description": "Caso de estudio · Plataforma de reservas turísticas",
       "meta_title": "Journey · Caso de estudio · Celes",
       "meta_description": "Caso de estudio: Journey — Simplificando procesos para servicios turísticos.",
       "hero": {

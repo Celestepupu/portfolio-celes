@@ -6,37 +6,22 @@ import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
 import DesafiosResizer from '@/components/DesafiosResizer'
 import CsCard from '@/components/CsCard'
-import { SITE_NAME } from '@/lib/site'
-
-const OG_IMAGE = {
-  url: '/og/pedilo.png',
-  width: 2400,
-  height: 1254,
-}
+import { shareMetadata } from '@/lib/site'
 
 export async function generateMetadata({ params }: PageProps<'/[lang]/work/pedilo'>): Promise<Metadata> {
   const { lang } = await params
   if (!hasLocale(lang)) return {}
   const cs = (await getDictionary(lang)).caseStudy.pedilo
-  const image = { ...OG_IMAGE, alt: cs.og_title }
   return {
     title: cs.meta_title,
     description: cs.meta_description,
-    // openGraph reemplaza por completo al del layout, por eso se repite siteName.
-    openGraph: {
+    ...shareMetadata({
       title: cs.og_title,
       description: cs.og_description,
-      siteName: SITE_NAME,
+      path: `/${lang}/work/pedilo`,
+      image: '/og/pedilo.png',
       type: 'article',
-      url: `/${lang}/work/pedilo`,
-      images: [image],
-    },
-    twitter: {
-      card: 'summary_large_image',
-      title: cs.og_title,
-      description: cs.og_description,
-      images: [image],
-    },
+    }),
   }
 }
 

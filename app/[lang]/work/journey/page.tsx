@@ -7,6 +7,7 @@ import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
 import DesafiosResizer from '@/components/DesafiosResizer'
 import CsCard from '@/components/CsCard'
+import { shareMetadata } from '@/lib/site'
 
 // Inter solo se usa en la tarjeta del producto (mockup del hero).
 const inter = Inter({
@@ -25,6 +26,13 @@ export async function generateMetadata({ params }: PageProps<'/[lang]/work/journ
     title: cs.meta_title,
     description: cs.meta_description,
     robots: { index: false, follow: false },
+    ...shareMetadata({
+      title: cs.og_title,
+      description: cs.og_description,
+      path: `/${lang}/work/journey`,
+      image: '/og/journey.png',
+      type: 'article',
+    }),
   }
 }
 

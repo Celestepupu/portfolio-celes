@@ -1,4 +1,9 @@
 {
+  "meta": {
+    "og_title": "Portfolio Celeste",
+    "og_description": "Product Designer"
+  },
+
   "hero": {
     "subtitle": "Scroll slowly. The path appears as you move. ↓",
 
@@ -245,6 +250,8 @@
     },
 
     "doku": {
+      "og_title": "Case Study – Doku",
+      "og_description": "Case Study · Travel App",
       "meta_title": "Doku · Case study · Celes",
       "meta_description": "Case study: Doku — Your whole trip, in one place.",
       "hero": {
@@ -336,6 +343,8 @@
       }
     },
     "journey": {
+      "og_title": "Case Study – Journey",
+      "og_description": "Case Study · Tour Booking Platform",
       "meta_title": "Journey · Case study · Celes",
       "meta_description": "Case study: Journey — Simplifying processes for tourism services.",
       "hero": {

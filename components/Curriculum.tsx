@@ -13,6 +13,7 @@ const timelineData = [
   { id: '3' },
   { id: '4' },
   { id: '5' },
+  { id: '6' },
 ]
 
 export default function Curriculum({ dict }: { dict: CurriculumDict }) {

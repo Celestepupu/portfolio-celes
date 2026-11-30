@@ -477,29 +477,34 @@
       "eyebrow": "Curriculum · Trayectoria",
       "items": {
         "1": {
-          "period": "2024 - Al presente",
-          "role": "Product Designer & Product Manager",
-          "company": "Pedilo Store · E-commerce Platforms · B2B Strategy & CRO"
+          "period": "2026 - Al presente",
+          "role": "Product Designer & Product Strategist",
+          "company": "Doku Travel: Travel Tech · Own Project · Builder · Mobile App"
         },
         "2": {
-          "period": "2023 - Al presente",
-          "role": "UX/UI & Product Designer",
-          "company": "Flydevs · Software Agency · AI, LegalTech, SaaS de Seguridad..."
+          "period": "2024 - 2026",
+          "role": "Product Designer & Product Manager",
+          "company": "Pedilo Store: E-commerce Platforms · B2B Strategy & CRO"
         },
         "3": {
-          "period": "Jul 2023 - Dic 2023",
+          "period": "2023 - 2026",
           "role": "UX/UI & Product Designer",
-          "company": "Journey · Travel Tech · B2B · MVP ·"
+          "company": "Flydevs: Software Agency · AI, LegalTech, SaaS de Seguridad..."
         },
         "4": {
-          "period": "Desde 2022",
-          "role": "Freelance UX/UI & Product Designer",
-          "company": "End-to-End · MVP · FinTech/Betting, Marketplaces, SaaS..."
+          "period": "Jul 2023 - Dic 2023",
+          "role": "UX/UI Designer & Product Strategist",
+          "company": "Journey: Travel Tech · B2B · MVP"
         },
         "5": {
+          "period": "Desde 2022",
+          "role": "UX/UI & Product Designer",
+          "company": "Freelance: End-to-End · MVP · FinTech/Betting, Marketplaces, SaaS..."
+        },
+        "6": {
           "period": "2010 - 2021",
           "role": "Trayectoria en Industria de Viajes y Turismo",
-          "company": "Gestión comercial y resolución de conflictos · B2B y B2C ·"
+          "company": "Tamesys · Mayorista de Turismo: Producto turístico · GDS · B2B y B2C"
         }
       }
     },

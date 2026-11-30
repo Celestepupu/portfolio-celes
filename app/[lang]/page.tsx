@@ -1,3 +1,4 @@
+import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import { getDictionary, hasLocale } from './dictionaries'
 import Navbar from '@/components/Navbar'
@@ -6,6 +7,19 @@ import Projects from '@/components/Projects'
 import About from '@/components/About'
 import Curriculum from '@/components/Curriculum'
 import Footer from '@/components/Footer'
+import { shareMetadata } from '@/lib/site'
+
+export async function generateMetadata({ params }: PageProps<'/[lang]'>): Promise<Metadata> {
+  const { lang } = await params
+  if (!hasLocale(lang)) return {}
+  const meta = (await getDictionary(lang)).meta
+  return shareMetadata({
+    title: meta.og_title,
+    description: meta.og_description,
+    path: `/${lang}`,
+    image: '/og/home.png',
+  })
+}
 
 export default async function Home({ params }: PageProps<'/[lang]'>) {
   const { lang } = await params

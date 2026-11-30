@@ -6,6 +6,7 @@ import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
 import DesafiosResizer from '@/components/DesafiosResizer'
 import CsCard from '@/components/CsCard'
+import { shareMetadata } from '@/lib/site'
 
 // Página no listada: se accede solo con el link directo.
 // No aparece en la home y se pide a los buscadores que no la indexen.
@@ -17,6 +18,13 @@ export async function generateMetadata({ params }: PageProps<'/[lang]/work/doku'
     title: cs.meta_title,
     description: cs.meta_description,
     robots: { index: false, follow: false },
+    ...shareMetadata({
+      title: cs.og_title,
+      description: cs.og_description,
+      path: `/${lang}/work/doku`,
+      image: '/og/doku.png',
+      type: 'article',
+    }),
   }
 }
 
